@@ -4,4 +4,5 @@
   next sync brings the third decimal by itself; a system that pushes its data has to send it again. Closed months are
   not reported as changed because of the third decimal alone. An approved prepayment share can go back to proposed when
   the close is refreshed, because its amount has gained a decimal. Other currencies are unchanged, except that the open
-  balance of a Daftra invoice, when Daftra does not send it, is worked out to the decimals of the invoice's own currency.
+  balance of a Daftra invoice, when Daftra does not send it, is worked out to the decimals of the invoice's own
+  currency. This was tested with a stand-in for each accounting system, not yet with a real account.
